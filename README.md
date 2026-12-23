@@ -87,3 +87,12 @@ Cybersecurity Student | Security Research Enthusiast
 ## Feedback
 
 Feedback, suggestions, and responsible contributions are welcome.
+## Screenshots
+
+### Main Interface
+
+![Main Interface](screenshots/Screenshot%202026-12-23%20222420.png)
+
+### Security Modules
+
+![Security Modules](screenshots/Screenshot%202026-12-23%20222439.png)
